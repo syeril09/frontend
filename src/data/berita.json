@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1757653065016,
+    "judul": "judul berita",
+    "isi": "ngyjam ggcihsncnbdvgyk",
+    "kategori": "Otomotif",
+    "gambar": "smk.jpg",
+    "tanggal": "2025-09-12T04:57:45.016Z"
+  },
+  {
+    "id": 1,
+    "judul": "Kegiatan MPLS 2024 di SMKN 8 Jember",
+    "isi": "Masa Pengenalan Lingkungan Sekolah berjalan meriah dengan berbagai kegiatan positif...",
+    "kategori": "Otomotif",
+    "gambar": "smk.jpg",
+    "tanggal": "2024-08-01T08:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "judul": "Prestasi Siswa Jurusan TKJ",
+    "isi": "Siswa TKJ meraih juara lomba IT tingkat provinsi berkat inovasi aplikasi edukasi...",
+    "kategori": "Komputer",
+    "gambar": "https://source.unsplash.com/400x250/?computer,laboratory",
+    "tanggal": "2024-08-02T08:00:00.000Z"
+  }
+]
